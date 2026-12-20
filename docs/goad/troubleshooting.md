@@ -10,6 +10,7 @@
 - [WireGuard VPN](#wireguard-vpn)
 - [PBS / Backup](#pbs--backup)
 - [General Guidelines](#general-guidelines)
+- [Incident Reports](#incident-reports)
 
 ---
 
@@ -387,3 +388,15 @@ cp /etc/pve/storage.cfg /etc/pve/storage.cfg.bak
 2. Check service status
 3. Review application logs
 4. Document every change for rollback capability
+
+---
+
+## Incident Reports
+
+Detailed post-incident reports (root cause analysis, resolution, lessons learned), available in English and French:
+
+| Report | Date | Summary |
+|--------|------|---------|
+| [License & Trust Recovery](../troubleshooting/GOAD-troubleshooting-license-trust-recovery.md) ([FR](../troubleshooting/GOAD-troubleshooting-licence-trust-recovery.fr.md)) | Aug 2026 | Expired evaluation licenses and broken member server trusts |
+| [License Automation False Negative](../troubleshooting/GOAD-troubleshooting-license-automation-false-negative.md) ([FR](../troubleshooting/GOAD-troubleshooting-licence-automation-false-negative.fr.md)) | Dec 2026 | Weekly rearm task monitoring only 1 VM out of 5 (DPAPI scope, regex parsing) |
+| [DC NTDS Failure & Recovery](../troubleshooting/GOAD-troubleshooting-dc-ntds-failure-recovery.md) ([FR](../troubleshooting/GOAD-troubleshooting-dc-ntds-failure-recovery.fr.md)) | Dec 2026 | DC02 boot loop `0xc00002e2`, Golden restore, trust and secure channel resynchronization |
